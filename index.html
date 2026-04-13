@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Neelima - Frontend Developer & UI/UX Designer">
+    <title>Neelima | Frontend Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#home" class="logo">@neelima_codes</a>
+        <ul class="nav-links">
+            <li><a href="#home" class="active"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#about"><i class="fas fa-user"></i> About</a></li>
+            <li><a href="#projects"><i class="fas fa-briefcase"></i> Projects</a></li>
+            <li><a href="#services"><i class="fas fa-graduation-cap"></i> Experience</a></li>
+            <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home reveal">
+        <div class="home-content">
+            <span class="badge">Available for freelance work</span>
+            <h1>Hi, I'm Neelima</h1>
+            <h2>Frontend Developer</h2>
+            <p>I create beautiful, functional, and user-centered digital experiences. With 2+ years of experience in web development, I bring ideas to life through clean code and thoughtful design.</p>
+            <div class="metrics">
+                <span><i class="fas fa-map-marker-alt" style="color: var(--accent-color);"></i> Based in Gudur, AP</span>
+                <span><i class="fas fa-briefcase" style="color: var(--accent-color);"></i> Available Now</span>
+            </div>
+            <div class="btn-group">
+                <a href="#contact" class="btn primary-btn"><i class="fab fa-instagram"></i> Hire Me</a>
+                <a href="assets/Thota_Neelima_Resume.pdf" download="Thota_Neelima_Resume.pdf" class="btn secondary-btn"><i class="fas fa-download"></i> Download CV</a>
+            </div>
+            <div class="socials">
+                <p>Follow me:</p>
+                <a href="https://github.com/neelima1199"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/thota-neelima-b2600b29a"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:thotaneelima1199@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+            <h1 class="watermark">@NEELIMA_CODES</h1>
+        </div>
+        <div class="home-img">
+            <img src="assets/home_avatar.png" alt="Neelima Avatar">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about reveal">
+        <div class="about-content">
+            <h2 class="section-title">ABOUT ME</h2>
+            <p>Hi! I'm Thota Neelima, a passionate Computer Science student at Indian Institute of Information Technology Senapati, Manipur.</p>
+            <p>I have hands-on experience as a Web Developer Intern at LevoTech Company and a Front End Developer Intern at FindTurf. I enjoy building responsive web applications and bringing ideas to life on the web.</p>
+            <p>Right now, my technical skills include:</p>
+            <ul class="skills-list">
+                <li><i class="fas fa-code"></i> C, HTML/CSS, JavaScript, SQL</li>
+                <li><i class="fas fa-layer-group"></i> React.js, Node.js, Flutter</li>
+                <li><i class="fas fa-tools"></i> VS Code, GitHub, Linux</li>
+                <li><i class="fas fa-paint-brush"></i> UI/UX Design</li>
+            </ul>
+        </div>
+        <div class="about-img">
+            <div class="img-wrapper">
+                <img src="assets/about_avatar.png" alt="About Avatar">
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects reveal">
+        <h2 class="section-title text-center">FEATURED WORK</h2>
+        <p class="section-subtitle">A showcase of my recent projects demonstrating expertise in frontend development, modern frameworks, and creative problem-solving.</p>
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="https://images.unsplash.com/photo-1555421689-491a97ff2040?w=800&auto=format&fit=crop" alt="E-Commerce Website">
+                </div>
+                <div class="project-info">
+                    <h3>E-Commerce Website</h3>
+                    <p>Modern online store with product filtering, cart, and payment system integration.</p>
+                    <div class="tags">
+                        <span>HTML</span><span>CSS</span><span>React</span><span>Node.js</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/neelima1199/Project1" class="btn secondary-btn"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="#projects" class="btn primary-btn view-details-btn" data-project="ecommerce"><i class="fas fa-info-circle"></i> View Details</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="assets/portfolio_preview.png" alt="Personal Portfolio Website">
+                </div>
+                <div class="project-info">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>Designed and developed a responsive personal portfolio website to showcase projects, skills, and experiences with smooth animations.</p>
+                    <div class="tags">
+                        <span>Next.js</span><span>Tailwind</span><span>Framer Motion</span><span>Vercel</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/neelima1199" class="btn secondary-btn"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="#projects" class="btn primary-btn view-details-btn" data-project="portfolio"><i class="fas fa-info-circle"></i> View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services reveal">
+        <h2 class="section-title text-center">Experience & Education</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon"><i class="fas fa-graduation-cap"></i></div>
+                <h3>Education</h3>
+                <p><strong>IIIT Senapati, Manipur</strong><br>Bachelor of Science in Computer Science (Sep 2023 - May 2027)</p>
+            </div>
+            <div class="service-card">
+                <div class="icon"><i class="fas fa-briefcase"></i></div>
+                <h3>Experience</h3>
+                <p><strong>FindTurf</strong> - Front End Developer Intern (Sep '25 - Oct '25)<br><br><strong>LevoTech Company</strong> - Web Developer Intern (May '24 - Jul '24)</p>
+            </div>
+            <div class="service-card">
+                <div class="icon"><i class="fas fa-trophy"></i></div>
+                <h3>Achievements</h3>
+                <p>Achieved 93 percentile in JEE Mains. Scored 99% in 10th grade. Led a chapter of 30+ members as Fraternity President.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact reveal">
+        <div class="contact-content">
+            <h2 class="section-title">Get In Touch</h2>
+            <p>Let's collaborate! I am always open to discussing exciting projects and new opportunities in the tech world.</p>
+            <ul class="contact-details">
+                <li><i class="fas fa-envelope"></i> thotaneelima1199@gmail.com</li>
+                <li><i class="fas fa-phone"></i> +91 7093820299</li>
+                <li><i class="fas fa-map-marker-alt"></i> Nalajalamma Street, Gudur, Andhra Pradesh 524101</li>
+            </ul>
+            <div class="socials mt-2">
+                <a href="https://github.com/neelima1199"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/thota-neelima-b2600b29a"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:thotaneelima1199@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="contact-form">
+            <form action="mailto:thotaneelima1199@gmail.com" method="post" enctype="text/plain">
+                <input type="text" name="Name" placeholder="Your Name" required>
+                <input type="email" name="Email" placeholder="Your Email" required>
+                <textarea name="Message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn primary-btn submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Project Details Modal -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body" id="modal-details">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
