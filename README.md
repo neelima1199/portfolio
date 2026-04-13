@@ -4,7 +4,7 @@ My personal portfolio built using Next.js and Tailwind CSS.
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 This project is built with [Next.js](https://nextjs.org), bootstrapped using `create-next-app`.
 
